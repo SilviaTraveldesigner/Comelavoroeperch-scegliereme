@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Come lavoro - Silvia Travel Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #f8f8f8;
+            color: #1a1a1a;
+            line-height: 1.7;
+        }
+        
+        .section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 48px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3.5rem;
+            color: #43899d;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            font-weight: 400;
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 2rem;
+            border-left: 5px solid #43899d;
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .card:nth-child(1) { animation-delay: 0.1s; }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.3s; }
+        .card:nth-child(4) { animation-delay: 0.4s; }
+        .card:nth-child(5) { animation-delay: 0.5s; }
+        .card:nth-child(6) { animation-delay: 0.6s; }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            gap: 1rem;
+        }
+        
+        .card-number {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #ffcf00;
+            color: #43899d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 700;
+            font-family: 'Cormorant Garamond', serif;
+            flex-shrink: 0;
+        }
+        
+        .card-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: #43899d;
+            margin: 0;
+        }
+        
+        .card-text {
+            font-size: 16px;
+            color: #1a1a1a;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+        
+        .benefit-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 2.5rem;
+            border-left: 5px solid #ffcf00;
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .benefit-card:nth-child(1) { animation-delay: 0.1s; }
+        .benefit-card:nth-child(2) { animation-delay: 0.2s; }
+        .benefit-card:nth-child(3) { animation-delay: 0.3s; }
+        .benefit-card:nth-child(4) { animation-delay: 0.4s; }
+        .benefit-card:nth-child(5) { animation-delay: 0.5s; }
+        
+        .benefit-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: #ffcf00;
+            margin-bottom: 1rem;
+        }
+        
+        .benefit-text {
+            font-size: 16px;
+            color: #1a1a1a;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+        
+        .closing {
+            text-align: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: #43899d;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 2px solid #ffcf00;
+        }
+        
+        .section-secondary {
+            background: #fff;
+        }
+        
+        @media (max-width: 768px) {
+            .section {
+                padding: 2.5rem 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 36px;
+                margin-bottom: 2rem;
+            }
+            
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            
+            .card-number {
+                width: 48px;
+                height: 48px;
+                font-size: 24px;
+            }
+            
+            .card-title {
+                font-size: 18px;
+            }
+            
+            .benefit-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="section">
+        <h2 class="section-title">Come lavoro</h2>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">1</div>
+                    <h3 class="card-title">Ti ascolto</h3>
+                </div>
+                <p class="card-text">Non è una consultazione, è una conversazione. Mi trovi su WhatsApp o compili il modulo, poi fissiamo una call di 15 minuti — vocale o video, come preferisci. In questo momento mi racconti tutto: dove vuoi andare, cosa senti che ti manca, come viaggi, quale è il tuo budget. Io prendo appunti, non do subito soluzioni. Solo ascolto davvero.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">2</div>
+                    <h3 class="card-title">Creo su misura per te</h3>
+                </div>
+                <p class="card-text">Finita la call, mi metto al lavoro. Studio ogni destinazione, cerco i fornitori locali che conosco, disegno gli itinerari nel dettaglio. Se il viaggio è semplice, in 3-4 giorni hai la proposta. Se è complesso, con più destinazioni, ci vogliono 8-10 giorni. Non ho fretta di consegnarvi niente. Ho fretta di consegnarvi il vostro viaggio.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">3</div>
+                    <h3 class="card-title">Ti presento tutto in video</h3>
+                </div>
+                <p class="card-text">Una call di 30 minuti, con zoom o come preferisci. Racconto il viaggio passo per passo, spiego le scelte, ti do il mio punto di vista da consulente e da viaggiatrice che ha vissuto quelle mete. Non è una recita. È una conversazione dove ti dico anche cosa potrebbe non andare, cosa potrebbe sorprenderti.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">4</div>
+                    <h3 class="card-title">Affiniamo insieme</h3>
+                </div>
+                <p class="card-text">Tre modifiche sono sempre incluse — gratis, senza discussioni. Voglio che il preventivo vi rappresenti davvero, al 100%. Dalla quarta modifica in poi, dipende dalla complessità, potremmo concordare un piccolo contributo che vi verrà restituito quando confermerete il viaggio. La proposta vi arriva via mail o WhatsApp, a voi la scelta.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">5</div>
+                    <h3 class="card-title">Confermiamo e prepariamo</h3>
+                </div>
+                <p class="card-text">Una volta approvato tutto, serve l'acconto (l'importo dipende dal tipo di viaggio e dalla data di partenza). Bonifico o carta di credito, come preferite. Una volta pagato, 10-12 giorni prima della partenza vi faccio una nuova video call: vi spiego i documenti, vi do consigli pratici, vi dico cosa mettere in valigia, dove mangiare.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-number">6</div>
+                    <h3 class="card-title">Sono con te sempre</h3>
+                </div>
+                <p class="card-text">Durante il viaggio mi trovate h24 al mio numero. Se manca qualcosa, se volete un consiglio, se vi serve aiuto — io ci sono. A fine vacanza mi scrivete, mi raccontate come è andata, mi mandate foto. E ricevete un buono viaggio valido un anno per il vostro prossimo viaggio.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section section-secondary">
+        <h2 class="section-title">Se scelgono me cosa trovano</h2>
+        
+        <div class="cards-grid">
+            <div class="benefit-card">
+                <h3 class="benefit-title">Itinerari su misura, fuori dai soliti canoni</h3>
+                <p class="benefit-text">Dimentica i pacchetti standardizzati. Ogni itinerario che creo non è un template: è costruito su di voi. Sulla vostra storia, i vostri gusti, il vostro modo di viaggiare. Non vi propongo la versione "classica" di una destinazione — vi propongo la vostra versione.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3 class="benefit-title">Esperienze fatte su misura per voi</h3>
+                <p class="benefit-text">Dalle escursioni private alle cene romantiche, dalle guide che vi aspettano già con il vostro nome, alle attività che nessun altro vi propone. Perché conosco i fornitori locali, conosco i posti veri, e so cosa vi farà stare bene. Non è improvvisazione: è scelta consapevole.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3 class="benefit-title">Collaborazioni con i migliori DMC locali</h3>
+                <p class="benefit-text">Non lavoro con agenzie di agenzie. Lavoro direttamente con i migliori operatori locali in ogni destinazione. Persone che conosco, che ho testato personalmente, che condividono il mio modo di pensare il viaggio. Questo vi garantisce qualità, autenticità, e un livello di cura che non trovate altrove.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3 class="benefit-title">Dettagli preparati ad hoc per ogni meta</h3>
+                <p class="benefit-text">Una guida personalizzata con consigli pratici, ristoranti selezionati, farmaci indispensabili, cosa mettere in valigia, dritte locali che solo chi conosce il posto può darvi. Ogni dettaglio è pensato per voi, per la vostra destinazione, per il vostro viaggio specifico.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3 class="benefit-title">24 anni di esperienza nei viaggi</h3>
+                <p class="benefit-text">Non sono una teorica. Ho lavorato nei viaggi per 24 anni. Ho capito cosa funziona, cosa no. Ho fatto errori, ho imparato. Conosco il settore, le dinamiche, i trucchi, i rischi, le opportunità. Questa esperienza è nel vostro viaggio.</p>
+            </div>
+        </div>
+        
+        <div class="closing">La mia consulenza è sempre gratuita. Vi lascio soli mai.</div>
+    </section>
+</body>
+</html>
